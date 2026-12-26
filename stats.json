@@ -1,0 +1,272 @@
+{
+  "total": 6359,
+  "alive": 4439,
+  "dead": 1920,
+  "unchecked": 0,
+  "average_latency_ms": 110.3,
+  "average_jitter_ms": 29.6,
+  "average_score": 93.09,
+  "last_checked": "2026-12-26 10:43:59",
+  "last_seen": "2026-12-26 10:38:24",
+  "protocols": {
+    "vless": {
+      "total": 3949,
+      "alive": 2338
+    },
+    "ss": {
+      "total": 1304,
+      "alive": 1176
+    },
+    "vmess": {
+      "total": 1016,
+      "alive": 861
+    },
+    "hysteria2": {
+      "total": 47,
+      "alive": 39
+    },
+    "trojan": {
+      "total": 43,
+      "alive": 25
+    }
+  },
+  "countries": {
+    "US": {
+      "total": 1703,
+      "alive": 1552
+    },
+    "DE": {
+      "total": 439,
+      "alive": 384
+    },
+    "NL": {
+      "total": 294,
+      "alive": 271
+    },
+    "FR": {
+      "total": 189,
+      "alive": 183
+    },
+    "CA": {
+      "total": 166,
+      "alive": 122
+    },
+    "GB": {
+      "total": 127,
+      "alive": 120
+    },
+    "IT": {
+      "total": 95,
+      "alive": 95
+    },
+    "CH": {
+      "total": 92,
+      "alive": 89
+    },
+    "SG": {
+      "total": 80,
+      "alive": 71
+    },
+    "BE": {
+      "total": 70,
+      "alive": 70
+    },
+    "SE": {
+      "total": 69,
+      "alive": 67
+    },
+    "JP": {
+      "total": 98,
+      "alive": 45
+    },
+    "ES": {
+      "total": 38,
+      "alive": 37
+    },
+    "AT": {
+      "total": 30,
+      "alive": 29
+    },
+    "MX": {
+      "total": 20,
+      "alive": 20
+    },
+    "IE": {
+      "total": 19,
+      "alive": 19
+    },
+    "TW": {
+      "total": 15,
+      "alive": 13
+    },
+    "ID": {
+      "total": 14,
+      "alive": 12
+    },
+    "PL": {
+      "total": 14,
+      "alive": 12
+    },
+    "BR": {
+      "total": 10,
+      "alive": 10
+    },
+    "LU": {
+      "total": 10,
+      "alive": 10
+    },
+    "LV": {
+      "total": 10,
+      "alive": 10
+    },
+    "NO": {
+      "total": 10,
+      "alive": 10
+    },
+    "TR": {
+      "total": 10,
+      "alive": 10
+    },
+    "EE": {
+      "total": 11,
+      "alive": 9
+    },
+    "FI": {
+      "total": 10,
+      "alive": 9
+    },
+    "HK": {
+      "total": 9,
+      "alive": 8
+    },
+    "TJ": {
+      "total": 7,
+      "alive": 7
+    },
+    "UA": {
+      "total": 7,
+      "alive": 7
+    },
+    "CO": {
+      "total": 6,
+      "alive": 6
+    },
+    "EG": {
+      "total": 6,
+      "alive": 6
+    },
+    "IS": {
+      "total": 6,
+      "alive": 6
+    },
+    "KR": {
+      "total": 6,
+      "alive": 6
+    },
+    "RS": {
+      "total": 6,
+      "alive": 6
+    },
+    "CZ": {
+      "total": 5,
+      "alive": 5
+    },
+    "DK": {
+      "total": 5,
+      "alive": 5
+    },
+    "SK": {
+      "total": 5,
+      "alive": 5
+    },
+    "TM": {
+      "total": 5,
+      "alive": 5
+    },
+    "IN": {
+      "total": 5,
+      "alive": 4
+    },
+    "BG": {
+      "total": 4,
+      "alive": 4
+    },
+    "HR": {
+      "total": 4,
+      "alive": 4
+    },
+    "IL": {
+      "total": 4,
+      "alive": 4
+    },
+    "LT": {
+      "total": 4,
+      "alive": 4
+    },
+    "PT": {
+      "total": 4,
+      "alive": 4
+    },
+    "MD": {
+      "total": 4,
+      "alive": 3
+    },
+    "NZ": {
+      "total": 4,
+      "alive": 3
+    },
+    "AU": {
+      "total": 3,
+      "alive": 3
+    },
+    "HU": {
+      "total": 3,
+      "alive": 3
+    },
+    "KH": {
+      "total": 3,
+      "alive": 3
+    },
+    "NP": {
+      "total": 3,
+      "alive": 3
+    },
+    "RO": {
+      "total": 3,
+      "alive": 3
+    },
+    "ZA": {
+      "total": 3,
+      "alive": 3
+    },
+    "AR": {
+      "total": 2,
+      "alive": 2
+    },
+    "BD": {
+      "total": 2,
+      "alive": 2
+    },
+    "CL": {
+      "total": 2,
+      "alive": 2
+    },
+    "MY": {
+      "total": 2,
+      "alive": 1
+    },
+    "GR": {
+      "total": 1,
+      "alive": 1
+    },
+    "LK": {
+      "total": 1,
+      "alive": 1
+    },
+    "TH": {
+      "total": 1,
+      "alive": 1
+    }
+  },
+  "updated_at": "2026-12-26 10:44 UTC"
+}
